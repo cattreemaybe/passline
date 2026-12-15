@@ -1,0 +1,24 @@
+name: 许愿官方精选冲分包
+description: 告诉我们你最希望官方预置哪个考试或科目的精品考纲包
+title: "[科目许愿] "
+labels: ["course-request"]
+body:
+  - type: input
+    id: exam_name
+    attributes:
+      label: 考试 / 科目名称
+      placeholder: 例如：高等数学（上）/ 线性代数 / 考研数学一 / CPA 会计 / FRM Part I
+    validations:
+      required: true
+  - type: input
+    id: exam_time
+    attributes:
+      label: 大概什么时候考试？
+      placeholder: 例如：1 月期末 / 5 月考证 / 12 月考研
+  - type: textarea
+    id: pain_point
+    attributes:
+      label: 这门课最让你头疼的题型或痛点是什么？
+      placeholder: 例如：公式太多记混、大题总算错步骤、时间紧只想保 60 分…
+    validations:
+      required: true

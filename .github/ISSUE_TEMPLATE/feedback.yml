@@ -1,0 +1,39 @@
+name: 内测体验反馈 / Bug 报告
+description: 反馈在使用 Passline 跃线时遇到的问题、卡点或改进建议
+title: "[反馈] "
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: 反馈类型
+      options:
+        - 功能建议 / 体验优化
+        - 考纲编译 / 公式渲染问题
+        - 题目计算或解析有误
+        - 页面 Bug / 手机端适配问题
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: subject
+    attributes:
+      label: 你正在准备的考试或科目
+      placeholder: 例如：大二概率论期末 / 线性代数 / FRM 一级 / 软考
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 具体描述
+      description: 发生了什么？你原本期待是什么效果？如果方便可以附上截图。
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: 使用设备
+      options:
+        - 电脑浏览器
+        - 手机浏览器
+        - 平板 / iPad
